@@ -4,9 +4,7 @@
 
 **公開ページ: https://mimish0778.github.io/**
 
-![電車の車内。ドアの上に路線図とゲームのスクリーンがある](docs/images/screenshot-train.webp)
-
-![PROJECTS 駅のページ。作品が一覧で並ぶ](docs/images/screenshot-projects.webp)
+![電車の車内。ドアの外に RESEARCH 駅の駅名標が見え、ドアの上に路線図とゲームのスクリーンがある](docs/images/screenshot.webp)
 
 ## 特徴
 
