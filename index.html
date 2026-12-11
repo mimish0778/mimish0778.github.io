@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>山本 修大 | ポートフォリオ</title>
+  <meta name="description" content="走り続ける電車の車内をそのままホームページにした、研究・作品・活動のポートフォリオ。" />
+  <meta name="theme-color" content="#05060a" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600&family=Saira:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- SPACE-JUMP, fitted onto the right screen -->
+  <div id="jump-shield"></div>
+  <div id="jump"></div>
+  <button type="button" class="close-btn" id="jump-exit"></button>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <!-- Hotspots positioned over 3D objects (keyboard accessible) -->
+  <div id="hotspots">
+    <button class="hotspot" id="hs-door" type="button"></button>
+    <button class="hotspot" id="hs-left" type="button"></button>
+    <button class="hotspot" id="hs-right" type="button"></button>
+  </div>
+
+  <!-- HUD -->
+  <div id="hud" hidden>
+    <div id="toolbar">
+      <button type="button" class="tool" id="btn-lang"></button>
+      <button type="button" class="tool" id="btn-sound" aria-pressed="true"></button>
+    </div>
+
+    <button type="button" id="btn-menu" aria-haspopup="dialog">
+      <span class="orbit" aria-hidden="true"><i></i></span>
+      <span class="menu-btn-label" id="menu-btn-label">MENU</span>
+      <span class="chev" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <!-- Station (behind the door) -->
+  <section id="station" class="overlay" role="dialog" aria-modal="true" aria-labelledby="station-title" hidden>
+    <div class="station-inner" id="station-inner"></div>
+    <button type="button" class="close-btn" id="station-close"></button>
+  </section>
+
+  <!-- Full-screen panels -->
+  <section id="panel" class="overlay" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden>
+    <div class="panel-inner" id="panel-inner"></div>
+    <button type="button" class="close-btn" id="panel-close"></button>
+  </section>
+
+  <!-- Route map (left screen) -->
+  <section id="route" class="overlay small" role="dialog" aria-modal="true" aria-labelledby="route-title" hidden>
+    <div class="route-inner" id="route-inner"></div>
+    <button type="button" class="close-btn" id="route-close"></button>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" role="dialog" aria-modal="true" aria-label="MENU" hidden>
+    <div class="menu-wipe" aria-hidden="true"></div>
+    <ul class="menu-list" id="menu-list" role="menu"></ul>
+    <div class="menu-bar"><span class="menu-bar-text" id="menu-desc"></span><span class="menu-help" id="menu-help"></span></div>
+    <button type="button" class="close-btn" id="menu-close"></button>
+  </section>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p style="color:#ffffff;padding:2rem;font-family:sans-serif">このサイトの表示には JavaScript が必要です。 / This site requires JavaScript.</p>
+  </noscript>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

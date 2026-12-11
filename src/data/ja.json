@@ -1,0 +1,641 @@
+{
+  "lang": "ja",
+  "meta": {
+    "title": "山本 修大 | ポートフォリオ",
+    "line": "PORTFOLIO LINE"
+  },
+  "ui": {
+    "next": "次は",
+    "nowAt": "ただいま",
+    "closeDoor": "ドアを閉める",
+    "close": "閉じる",
+    "menu": "MENU",
+    "menuOpen": "メニューを開く",
+    "langToggle": "English に切り替える",
+    "langShort": "JA",
+    "on": "ON",
+    "off": "OFF",
+    "doorLabel": "ドアを開けて {station} を見る",
+    "leftScreenLabel": "路線図を開く（次の駅: {station}）",
+    "rightScreenLabel": "SPACE-JUMP をプレイする",
+    "routeTitle": "路線図",
+    "routeHint": "駅を選ぶと、次に停まる駅が切り替わります。",
+    "demo": "デモ",
+    "github": "GitHub",
+    "article": "紹介記事",
+    "upcoming": "UPCOMING",
+    "period": "制作時期",
+    "tech": "使用技術",
+    "form": "形態",
+    "role": "担当",
+    "highlight": "工夫した点",
+    "methods": "手法",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "menuHelp": "上下キーで選択 / Enter で決定 / Esc で閉じる",
+    "toProjects": "PROJECTS で見る",
+    "reducedMotion": "動きを減らす設定に合わせて演出を弱めています",
+    "sound": "SOUND",
+    "soundToggleOff": "サウンドをオフにする",
+    "soundToggleOn": "サウンドをオンにする",
+    "githubOrig": "GitHub（C / OpenGL 原版）",
+    "researchWork": "取り組んだこと",
+    "screenExit": "スクリーンから離れる"
+  },
+  "stations": [
+    {
+      "id": "research",
+      "code": "S-01",
+      "name": "RESEARCH",
+      "sub": "研究"
+    },
+    {
+      "id": "projects",
+      "code": "S-02",
+      "name": "PROJECTS",
+      "sub": "作品"
+    },
+    {
+      "id": "activities",
+      "code": "S-03",
+      "name": "ACTIVITIES",
+      "sub": "活動"
+    }
+  ],
+  "menu": [
+    {
+      "id": "profile",
+      "label": "PROFILE",
+      "sub": "自己紹介",
+      "desc": "名前、所属、スキルと資格。"
+    },
+    {
+      "id": "research",
+      "label": "RESEARCH",
+      "sub": "研究",
+      "desc": "画像認識とセンサデータを使った研究。S-01 駅に停車します。"
+    },
+    {
+      "id": "projects",
+      "label": "PROJECTS",
+      "sub": "作品",
+      "desc": "Web アプリ・ゲーム・AI アプリの6作品。S-02 駅に停車します。"
+    },
+    {
+      "id": "activities",
+      "label": "ACTIVITIES",
+      "sub": "活動",
+      "desc": "学歴と研究を軸にした年表。S-03 駅に停車します。"
+    },
+    {
+      "id": "site",
+      "label": "THIS SITE",
+      "sub": "このサイト",
+      "desc": "このサイトの仕組みと使用技術。"
+    },
+    {
+      "id": "contact",
+      "label": "CONTACT",
+      "sub": "連絡先",
+      "desc": "メールと GitHub。"
+    }
+  ],
+  "research": {
+    "lead": "人の生活に関わる状態を、データから推定する研究に取り組んでいます。学部ではスマートフォンのセンサから歩数を、修士では部屋の画像から片付き具合を推定しています。",
+    "affiliation": "東京都市大学大学院 環境情報学研究科 環境情報学専攻",
+    "items": [
+      {
+        "tag": "MASTER",
+        "label": "修士研究",
+        "period": "2026年4月〜",
+        "title": "ViT による部屋の片付き具合の自動推定（仮題）",
+        "summary": "部屋の画像から、片付き具合を自動でスコア化する研究です。研究室の先行研究（CNN による推定）を引き継ぎ、画像認識モデル Vision Transformer（ViT）による精度の向上と、その応用に取り組んでいます。",
+        "methods": [
+          "Vision Transformer（画像認識モデル）",
+          "公開データで学習したモデルを経由する2段階の転移学習",
+          "回帰による連続スコアの推定",
+          "遮蔽法による注目箇所の可視化（試作）"
+        ],
+        "role": "類似研究の手法を論文の記述をもとに再現し、条件を一つずつ変えて比較しました。そのうえで、先行研究のデータに合わせて連続値を出力する回帰モデルに作り替え、先行研究と同じ評価方法で比較しています。",
+        "tech": [
+          "Python",
+          "PyTorch"
+        ]
+      },
+      {
+        "tag": "EXHIBIT",
+        "label": "研究展示",
+        "period": "2026年9月12〜13日",
+        "title": "横浜祭 研究室展示: 片付き具合推定システム",
+        "summary": "ミニチュアの部屋をカメラで撮影し、片付き具合をその場で採点する展示システムを1人で開発しました。学園祭の研究室展示で、小学生から大人まで多くの来場者に体験してもらいました。",
+        "methods": [
+          "カメラ映像を一定間隔で採点",
+          "CPU のみ・オフラインで動作",
+          "実行ファイル化して展示用 PC で運用"
+        ],
+        "role": "システムの設計・開発から、展示での運用まで1人で行いました。カメラの角度が少し変わるだけで点数が変わるなど、実際の部屋の画像で学習したモデルをミニチュアに使う難しさが見えたため、現在も改良を続けています。",
+        "tech": [
+          "Python",
+          "PyTorch",
+          "OpenCV",
+          "Flask",
+          "PyInstaller"
+        ]
+      },
+      {
+        "tag": "BACHELOR",
+        "label": "学部研究",
+        "period": "2024年9月〜2026年3月",
+        "title": "デュアルタスクトレーニングアプリにおける歩数計測",
+        "summary": "足踏みをしながら計算問題を解く「デュアルタスクトレーニング」を、家庭でスマートフォン1台で行えるようにするための歩数計測手法を提案しました。スマートフォンを手に持って画面を見ながら足踏みすると、標準の歩数計では正しく数えられないことが課題でした。",
+        "methods": [
+          "ジャイロセンサ Z 軸（Yaw 軸）の角速度を使用",
+          "ローパスフィルタで平滑化",
+          "向きが切り替わる点（ゼロクロス）を数える",
+          "直近の変化量に合わせたしきい値で誤検出を抑える"
+        ],
+        "role": "実際の足踏みデータを集めてグラフで見比べ、使う信号（ジャイロの Z 軸）を選びました。手法の候補を実データで試して取捨選択し、しきい値の係数を比較して決めました。データ計測用の Android アプリは、必要な機能と画面を自分で決め、生成AIを活用して作りました。",
+        "tech": [
+          "Python",
+          "Kotlin（Android）",
+          "生成AI"
+        ]
+      }
+    ],
+    "note": "掲載は公開・発表済みの範囲に限っています。"
+  },
+  "projects": {
+    "lead": "Web アプリ、ゲーム、AI アプリの6作品です。生成AIを使った部分は、作品ごとに明記しています。",
+    "items": [
+      {
+        "id": "after-flow",
+        "title": "after-flow",
+        "glyph": "AF",
+        "one": "遺族の手続きを、タスク管理と AI エージェントで支える Web アプリ",
+        "event": "ハッカソン AI HACK 2026",
+        "period": "2026年9月",
+        "form": "3人チーム",
+        "role": "フロントエンド担当",
+        "tech": [
+          "TypeScript",
+          "React",
+          "TanStack Query",
+          "Tailwind CSS",
+          "MSW"
+        ],
+        "highlight": [
+          "API の仕様をもとに MSW でモック API を用意し、バックエンドの完成を待たずに画面開発を進めました。",
+          "生成AIに任せた画面は情報が多く、何をすればよいか分かりにくかったため、利用者が次の行動に迷わないことを最優先に画面構成を自分で設計し直し、その設計をもとに生成AIで作り直しました。",
+          "高齢の利用者も想定してユニバーサルデザインフォントを採用し、文字を拡大してもレイアウトが崩れないように調整しました。"
+        ],
+        "links": [
+          {
+            "type": "github",
+            "url": "https://github.com/after-flow/after-flow"
+          },
+          {
+            "type": "article",
+            "url": "https://qiita.com/Mimish/items/38a5595e9b7fb1674c07"
+          }
+        ]
+      },
+      {
+        "id": "cocoris",
+        "shots": [
+          "cocoris-1.webp",
+          "cocoris-2.webp",
+          "cocoris-3.webp"
+        ],
+        "shotLayout": "phones",
+        "title": "ココリス",
+        "glyph": "CO",
+        "one": "よく行く場所を地震の危険度が高い順に並べ、指定避難場所まで示す防災 Web アプリ",
+        "event": "都知事杯オープンデータ・ハッカソン 2026",
+        "period": "2026年8月",
+        "form": "3人チーム",
+        "role": "企画（2人で共同）、アプリの実装",
+        "tech": [
+          "TypeScript",
+          "React",
+          "MapLibre GL JS",
+          "Python",
+          "Cloudflare Pages",
+          "Claude Code"
+        ],
+        "highlight": [
+          "東京都の町丁目別の地震危険度など複数のオープンデータを組み合わせ、データ間で表記が異なる町丁目名を Python で正規化して結合しました。",
+          "避難先は最寄りの施設ではなく、東京都が地区ごとに指定する公式の避難場所を表示しています。",
+          "位置履歴の処理をブラウザ内で完結させ、サーバーを持たない構成で公開しました。実装には Claude Code を使い、自分はどのデータなら根拠を示せるか、どの機能を削るかの判断に時間を割きました。"
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://cocoris.pages.dev"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/cocoris"
+          }
+        ]
+      },
+      {
+        "id": "crack-shot",
+        "title": "CRACK-SHOT",
+        "glyph": "CS",
+        "one": "2つの球を結んだ線を通してホールに入れる、3D ミニゴルフパズル（全4ステージ）",
+        "event": "",
+        "period": "2026年3月〜6月",
+        "form": "個人",
+        "role": "企画、Unity エディタでのシーン・ステージ構成、デバッグ。コードは生成AI（Claude Code）が書きました。",
+        "tech": [
+          "Unity",
+          "C#",
+          "Claude Code"
+        ],
+        "highlight": [
+          "速い球が当たり判定をすり抜ける問題に気づき、前後のフレームの位置を結んだ線分と GATE の線分の交差を計算して判定する方式に切り替えました。",
+          "命名などを統一する自分用のコーディング規約を Markdown にまとめて生成AIに読み込ませ、ミスが出なくなるまで規約を調整しました。",
+          "表示方法によって違って見えるネオンの色を細かく調整し、世界観を統一しました。"
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://unityroom.com/games/crack-shot"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/crack-shot"
+          }
+        ]
+      },
+      {
+        "id": "monorink",
+        "title": "Mono Rink",
+        "glyph": "MR",
+        "one": "1台のキーボードで2人が対戦するエアホッケー。カーブショットの駆け引きが見どころ",
+        "event": "",
+        "period": "2025年10月〜12月",
+        "form": "個人",
+        "role": "企画からコードまですべて自分で担当（コードは手書き）",
+        "tech": [
+          "Unity",
+          "C#"
+        ],
+        "highlight": [
+          "カーブショットを各プレイヤー3回までに限り、使うか温存するかの駆け引きが生まれるようにしました。",
+          "パックの速さに上限と下限を設け、ラリーの途中で止まったり速すぎて見えなくなったりしないようにしました。",
+          "9点先取にして、短時間で決着がつくテンポにしています。"
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://unityroom.com/games/monorink"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/monorink"
+          }
+        ]
+      },
+      {
+        "id": "space-jump",
+        "title": "SPACE-JUMP",
+        "glyph": "SJ",
+        "one": "雪だるまがトゲを跳び越えて進む横スクロールアクション。車内の右側のスクリーンで遊べます",
+        "event": "授業「ビジュアライゼーション」の課題",
+        "period": "2024年6月（原版）／2026年6〜7月（Three.js 版）",
+        "form": "個人",
+        "role": "原版は企画からコードまで自分で書きました（C 言語・OpenGL、約750行）。ブラウザで遊べる Three.js 版への移植には生成AIを使いました。",
+        "tech": [
+          "C",
+          "OpenGL",
+          "Three.js",
+          "JavaScript"
+        ],
+        "highlight": [
+          "キャラクター、トゲ、ロケット、星は外部素材を使わず、球・円柱・円錐・箱を組み合わせて作っています。",
+          "進んだ距離がスコアになり、最高記録を更新すると演出が入ります。操作は Space・上キー・クリック・タップに対応しています。",
+          "Three.js 版では、ぶつかるとキャラクターがパーツごとに分かれて飛び散る演出と、タイトル画面からプレイ画面への切り替え演出を加えました。"
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://mimish0778.github.io/space-jump/"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/space-jump"
+          },
+          {
+            "type": "githubOrig",
+            "url": "https://github.com/mimish0778/space-jump-opengl"
+          }
+        ]
+      },
+      {
+        "id": "octopus",
+        "title": "たこ先生の8本足会議",
+        "glyph": "8",
+        "one": "悩みを入力すると、8本足のたこ先生が8つの視点からアイデアを出す AI アプリ",
+        "event": "AI ハッカソン（制作3時間）",
+        "period": "2026年6月",
+        "form": "2人チーム",
+        "role": "実装（生成AIを使ってコーディング）",
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Gemini API",
+          "Cloudflare Workers"
+        ],
+        "highlight": [
+          "システムプロンプトで8つの視点を指示し、応答を JSON で受け取って、足を一本ずつ伸ばしてコメントする演出につなげました。",
+          "API キーがブラウザ側に露出する問題には制作中から気づいていましたが、3時間では対応しきれなかったため、ハッカソン後に Cloudflare Workers 経由で API を呼び出す構成に改修しました。"
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://mimish0778.github.io/octopus-meeting/"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/octopus-meeting"
+          }
+        ]
+      }
+    ]
+  },
+  "activities": {
+    "lead": "学歴と研究を主軸に、その時々の活動を横に並べた年表です。",
+    "axisLabel": "主軸（学歴・研究）",
+    "sideLabel": "活動",
+    "items": [
+      {
+        "date": "2022.04",
+        "main": "東京都市大学 メディア情報学部 情報システム学科 入学",
+        "side": []
+      },
+      {
+        "date": "2023.09",
+        "main": "",
+        "side": [
+          {
+            "text": "子ども向けプログラミング教室でメンターを始める（現在も継続）"
+          }
+        ]
+      },
+      {
+        "date": "2024.03",
+        "main": "",
+        "side": [
+          {
+            "text": "プログラミングコンテストに3人チームで参加（〜8月）。演出を担当"
+          }
+        ]
+      },
+      {
+        "date": "2024.06",
+        "main": "",
+        "side": [
+          {
+            "text": "SPACE-JUMP を授業の課題として C 言語と OpenGL で制作",
+            "project": "space-jump"
+          }
+        ]
+      },
+      {
+        "date": "2024.08",
+        "main": "",
+        "side": [
+          {
+            "text": "基本情報技術者試験に合格"
+          }
+        ]
+      },
+      {
+        "date": "2024.09",
+        "main": "学部研究を開始（スマートフォンでの歩数計測）",
+        "side": []
+      },
+      {
+        "date": "2025.10",
+        "main": "",
+        "side": [
+          {
+            "text": "Mono Rink を制作（〜12月）",
+            "project": "monorink"
+          }
+        ]
+      },
+      {
+        "date": "2026.03",
+        "main": "学部を卒業（学士・情報学）",
+        "side": [
+          {
+            "text": "IT 企業主催のアイデアソンで優勝（4人チーム）"
+          },
+          {
+            "text": "インフラエンジニアのインターンシップに参加（6日間）"
+          },
+          {
+            "text": "CRACK-SHOT を制作（〜6月）",
+            "project": "crack-shot"
+          }
+        ]
+      },
+      {
+        "date": "2026.04",
+        "main": "東京都市大学大学院 環境情報学研究科 環境情報学専攻 修士課程に入学、修士研究を開始",
+        "side": []
+      },
+      {
+        "date": "2026.06",
+        "main": "",
+        "side": [
+          {
+            "text": "AI ハッカソンに参加（制作3時間）",
+            "project": "octopus"
+          },
+          {
+            "text": "SPACE-JUMP を生成AIで Three.js へ移植して公開",
+            "project": "space-jump"
+          }
+        ]
+      },
+      {
+        "date": "2026.08",
+        "main": "",
+        "side": [
+          {
+            "text": "都知事杯オープンデータ・ハッカソン 2026 に参加",
+            "project": "cocoris"
+          }
+        ]
+      },
+      {
+        "date": "2026.09",
+        "main": "横浜祭で研究展示（片付き具合推定システム）",
+        "side": [
+          {
+            "text": "企業のオープンカンパニー（IT エンジニアコース）に参加"
+          },
+          {
+            "text": "ハッカソン AI HACK に参加",
+            "project": "after-flow"
+          }
+        ]
+      },
+      {
+        "date": "2027.03",
+        "main": "",
+        "upcoming": true,
+        "side": [
+          {
+            "text": "夢祭で研究展示を出展予定（横浜祭の展示を改良中）"
+          }
+        ]
+      },
+      {
+        "date": "2028.03",
+        "main": "修士課程 修了見込み",
+        "upcoming": true,
+        "side": []
+      }
+    ]
+  },
+  "profile": {
+    "name": "山本 修大",
+    "kana": "やまもと しゅうた",
+    "affiliation": [
+      "東京都市大学大学院 環境情報学研究科 環境情報学専攻 修士課程（2028年3月 修了見込み）",
+      "東京都市大学 メディア情報学部 情報システム学科 卒業（2026年3月）"
+    ],
+    "bio": [
+      "画像認識を中心とした機械学習の研究をしながら、Web アプリやゲーム、AI アプリを作っています。",
+      "作るときは、使う人が迷わないことと、細部の手触りにこだわります。生成AIも積極的に使いますが、どこを自分で決め、どこを任せたのかを説明できるようにしています。",
+      "学部時代から、子ども向けプログラミング教室のメンターとして、ものづくりを教えています。"
+    ],
+    "skillGroups": [
+      {
+        "label": "機械学習・研究",
+        "items": [
+          "Python",
+          "PyTorch（ViT・転移学習）",
+          "OpenCV",
+          "Flask"
+        ]
+      },
+      {
+        "label": "Web",
+        "items": [
+          "TypeScript",
+          "React",
+          "JavaScript",
+          "HTML / CSS",
+          "Three.js",
+          "MapLibre GL JS",
+          "Vite",
+          "PHP / MySQL"
+        ]
+      },
+      {
+        "label": "ゲーム・グラフィックス",
+        "items": [
+          "C / OpenGL",
+          "Unity（C#）",
+          "C++"
+        ]
+      },
+      {
+        "label": "インフラ・開発環境",
+        "items": [
+          "Linux でのサーバー構築（授業）",
+          "AWS EC2（インターン）",
+          "Git / GitHub",
+          "Claude Code"
+        ]
+      }
+    ],
+    "certLabel": "資格",
+    "certs": [
+      "基本情報技術者試験（2024年8月）"
+    ],
+    "skillsLabel": "スキル",
+    "affLabel": "所属"
+  },
+  "site": {
+    "lead": "宇宙を走り続ける電車の車内を、そのままホームページにしたポートフォリオです。ドアをクリックすると電車が次の駅に停まり、ドアが開いて研究・作品・活動の各ページが表示されます。",
+    "sections": [
+      {
+        "h": "使用技術",
+        "p": [
+          "Three.js（3D 描画）、Vite（ビルド）、Web Audio API（音）、HTML / CSS / JavaScript。フレームワークを使わない静的サイトで、GitHub Pages で公開しています。"
+        ]
+      },
+      {
+        "h": "3D の車内と駅",
+        "p": [
+          "車内、座席、ドア、つり革、駅のホームは、外部の 3D モデルを使わず、角を丸めた箱などの基本図形をコードで組み合わせて作っています。",
+          "窓の外の星空と星雲はシェーダーで描き、電車の速度に合わせて流れます。"
+        ]
+      },
+      {
+        "h": "光の演出",
+        "p": [
+          "照明は「外から差し込む光」を意識しています。窓とドアのガラスに面光源を置き、宇宙を走っているあいだは淡く青い光、駅に近づくと少しずつ明るく白い光に変わります。ホームの柱が窓の前を通るたびに光が揺らぎ、ドアが開くと戸口から光が入ります。"
+        ]
+      },
+      {
+        "h": "2つのスクリーン",
+        "p": [
+          "ドアの上の左のスクリーンは路線図で、次に停まる駅を選べます。表示はすべて canvas にコードで描いています。",
+          "右のスクリーンでは、自作ゲーム SPACE-JUMP をそのまま遊べます。カメラがスクリーンに寄ると、ゲームの画面が斜めから見たスクリーンの形にぴったり重なるよう、CSS の matrix3d で変形して表示しています。"
+        ]
+      },
+      {
+        "h": "UI とカメラ",
+        "p": [
+          "ボタンやパネルは、車内の雰囲気に合わせたガラス調のデザインで統一しています。カメラはゆっくり漂うように動き、ドアやスクリーンを選ぶとそこへなめらかに寄ります。"
+        ]
+      },
+      {
+        "h": "音",
+        "p": [
+          "BGM「Light Beneath the Surface」は Google Gemini で生成した曲で、ループで流しています。効果音は音声ファイルを使わず、BGM のテンポとキーに合わせて、低めの鉄琴のような音を Web Audio API でコードから合成しています。走行音は速度に合わせて変わります。"
+        ]
+      },
+      {
+        "h": "工夫した点",
+        "p": [
+          "ドアのクリックから、減速、停車、到着チャイム、ドアの開閉、次の駅への出発までを一つの状態遷移として管理し、どの順番で操作しても表示が食い違わないようにしています。",
+          "日本語と英語の文章はすべてデータとして分けて持ち、ページを再読み込みせずに切り替えます。スマートフォン、キーボード操作、動きを減らす設定にも対応しています。"
+        ]
+      },
+      {
+        "h": "生成AIの利用",
+        "p": [
+          "企画・構成・掲載内容・見た目の方向性は自分で決め、実装には生成AI（Claude Code）を使いました。BGM は Google Gemini で生成しました。"
+        ]
+      },
+      {
+        "h": "フォント",
+        "p": [
+          "Saira、Saira Condensed、Zen Kaku Gothic New（いずれも SIL Open Font License 1.1、Google Fonts から読み込み）。"
+        ]
+      }
+    ],
+    "repoLabel": "このサイトのリポジトリ",
+    "repo": "https://github.com/mimish0778/mimish0778.github.io"
+  },
+  "contact": {
+    "lead": "ご連絡はメールでお願いします。",
+    "mailLabel": "メール",
+    "links": [
+      {
+        "label": "GitHub",
+        "handle": "mimish0778",
+        "url": "https://github.com/mimish0778"
+      }
+    ]
+  }
+}

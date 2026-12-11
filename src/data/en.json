@@ -1,0 +1,641 @@
+{
+  "lang": "en",
+  "meta": {
+    "title": "Shuta Yamamoto | Portfolio",
+    "line": "PORTFOLIO LINE"
+  },
+  "ui": {
+    "next": "NEXT",
+    "nowAt": "NOW AT",
+    "closeDoor": "Close the door",
+    "close": "Close",
+    "menu": "MENU",
+    "menuOpen": "Open menu",
+    "langToggle": "Switch to Japanese",
+    "langShort": "EN",
+    "on": "ON",
+    "off": "OFF",
+    "doorLabel": "Open the door to {station}",
+    "leftScreenLabel": "Open the route map (next: {station})",
+    "rightScreenLabel": "Play SPACE-JUMP",
+    "routeTitle": "Route map",
+    "routeHint": "Pick a station to change where the train stops next.",
+    "demo": "Demo",
+    "github": "GitHub",
+    "article": "Article",
+    "upcoming": "UPCOMING",
+    "period": "Period",
+    "tech": "Tech",
+    "form": "Team size",
+    "role": "My role",
+    "highlight": "What I worked on",
+    "methods": "Methods",
+    "copy": "Copy",
+    "copied": "Copied",
+    "menuHelp": "Up / Down to select, Enter to open, Esc to close",
+    "toProjects": "See in PROJECTS",
+    "reducedMotion": "Effects are reduced to follow your motion settings",
+    "sound": "SOUND",
+    "soundToggleOff": "Turn sound off",
+    "soundToggleOn": "Turn sound on",
+    "githubOrig": "GitHub (C / OpenGL original)",
+    "researchWork": "What I did",
+    "screenExit": "Step back from the screen"
+  },
+  "stations": [
+    {
+      "id": "research",
+      "code": "S-01",
+      "name": "RESEARCH",
+      "sub": "Research"
+    },
+    {
+      "id": "projects",
+      "code": "S-02",
+      "name": "PROJECTS",
+      "sub": "Projects"
+    },
+    {
+      "id": "activities",
+      "code": "S-03",
+      "name": "ACTIVITIES",
+      "sub": "Activities"
+    }
+  ],
+  "menu": [
+    {
+      "id": "profile",
+      "label": "PROFILE",
+      "sub": "About me",
+      "desc": "Name, affiliation, skills and certification."
+    },
+    {
+      "id": "research",
+      "label": "RESEARCH",
+      "sub": "Research",
+      "desc": "Image recognition and sensor data. Stops at S-01."
+    },
+    {
+      "id": "projects",
+      "label": "PROJECTS",
+      "sub": "Projects",
+      "desc": "Six works: web, games and AI apps. Stops at S-02."
+    },
+    {
+      "id": "activities",
+      "label": "ACTIVITIES",
+      "sub": "Activities",
+      "desc": "A timeline built around study and research. Stops at S-03."
+    },
+    {
+      "id": "site",
+      "label": "THIS SITE",
+      "sub": "This site",
+      "desc": "How this site works and what it is built with."
+    },
+    {
+      "id": "contact",
+      "label": "CONTACT",
+      "sub": "Contact",
+      "desc": "Email and GitHub."
+    }
+  ],
+  "research": {
+    "lead": "My research estimates states of everyday life from data: step counts from smartphone sensors in my bachelor's work, and room tidiness from photos in my master's work.",
+    "affiliation": "Graduate School of Environmental and Information Studies, Tokyo City University",
+    "items": [
+      {
+        "tag": "MASTER",
+        "label": "Master's research",
+        "period": "Apr 2026 -",
+        "title": "Estimating room tidiness with ViT (working title)",
+        "summary": "I am building a model that scores how tidy a room is from a single photo. Taking over earlier work in my lab (a CNN-based estimator), I am working on improving accuracy with the Vision Transformer (ViT), an image recognition model, and on applying it.",
+        "methods": [
+          "Vision Transformer (image recognition model)",
+          "Two-stage transfer learning through a model trained on public data",
+          "Regression for a continuous score",
+          "Occlusion-based visualization of the areas that matter (prototype)"
+        ],
+        "role": "I reproduced the method of a related study from its paper and compared conditions one at a time. I then reworked it into a regression model that outputs continuous scores for the earlier study's data, and I compare the two under the same evaluation as the earlier study.",
+        "tech": [
+          "Python",
+          "PyTorch"
+        ]
+      },
+      {
+        "tag": "EXHIBIT",
+        "label": "Exhibition",
+        "period": "Sep 12-13, 2026",
+        "title": "University festival lab exhibit: room tidiness scorer",
+        "summary": "I built, on my own, an exhibit that films a miniature room and scores its tidiness on the spot. At the university festival's lab exhibition, many visitors, from elementary school children to adults, tried it out.",
+        "methods": [
+          "Scores the camera feed at fixed intervals",
+          "Runs offline on a CPU only",
+          "Packaged as an executable for the exhibition PC"
+        ],
+        "role": "I designed and built the system and ran it at the exhibit, all on my own. Small changes in camera angle shifted the score, which showed how hard it is to apply a model trained on photos of real rooms to a miniature, so I am still improving it.",
+        "tech": [
+          "Python",
+          "PyTorch",
+          "OpenCV",
+          "Flask",
+          "PyInstaller"
+        ]
+      },
+      {
+        "tag": "BACHELOR",
+        "label": "Bachelor's research",
+        "period": "Sep 2024 - Mar 2026",
+        "title": "Step counting for a dual-task training app",
+        "summary": "Dual-task training means doing exercise and a mental task at once, such as stepping in place while solving arithmetic. I proposed a step counting method so it can be done at home with one smartphone. The challenge: when people step while holding the phone and watching the screen, the standard step counter cannot count correctly.",
+        "methods": [
+          "Angular velocity on the gyroscope Z (yaw) axis",
+          "Smoothing with a low-pass filter",
+          "Counting the points where the direction flips (zero crossings)",
+          "A threshold that follows recent changes to avoid false counts"
+        ],
+        "role": "I collected real stepping data, compared it on graphs and chose the signal to use (gyroscope Z axis). I tested candidate methods on real data, kept what worked and chose the threshold coefficient by comparison. For the Android data logging app, I decided the features and screens and built it with generative AI.",
+        "tech": [
+          "Python",
+          "Kotlin (Android)",
+          "Generative AI"
+        ]
+      }
+    ],
+    "note": "Only work that has already been made public or presented is shown here."
+  },
+  "projects": {
+    "lead": "Six works across web apps, games and AI apps. Each one notes which parts were made with generative AI.",
+    "items": [
+      {
+        "id": "after-flow",
+        "title": "after-flow",
+        "glyph": "AF",
+        "one": "A web app that helps bereaved families through paperwork with task management and an AI agent",
+        "event": "AI HACK 2026 hackathon",
+        "period": "Sep 2026",
+        "form": "Team of 3",
+        "role": "Frontend",
+        "tech": [
+          "TypeScript",
+          "React",
+          "TanStack Query",
+          "Tailwind CSS",
+          "MSW"
+        ],
+        "highlight": [
+          "I set up a mock API with MSW from the agreed API spec, so screens could be built without waiting for the backend.",
+          "The screens I first left to generative AI showed too much at once. I redesigned the layout myself so users always know what to do next, then had the AI rebuild the screens from that design.",
+          "With older users in mind, I chose a universal design font and made sure the layout holds when text is enlarged."
+        ],
+        "links": [
+          {
+            "type": "github",
+            "url": "https://github.com/after-flow/after-flow"
+          },
+          {
+            "type": "article",
+            "url": "https://qiita.com/Mimish/items/38a5595e9b7fb1674c07"
+          }
+        ]
+      },
+      {
+        "id": "cocoris",
+        "shots": [
+          "cocoris-1.webp",
+          "cocoris-2.webp",
+          "cocoris-3.webp"
+        ],
+        "shotLayout": "phones",
+        "title": "Cocoris",
+        "glyph": "CO",
+        "one": "A disaster-prep web app that ranks the places you visit often by earthquake risk and shows the designated evacuation site for each",
+        "event": "Tokyo Governor's Cup Open Data Hackathon 2026",
+        "period": "Aug 2026",
+        "form": "Team of 3",
+        "role": "Planning (with one teammate) and app implementation",
+        "tech": [
+          "TypeScript",
+          "React",
+          "MapLibre GL JS",
+          "Python",
+          "Cloudflare Pages",
+          "Claude Code"
+        ],
+        "highlight": [
+          "I combined several Tokyo open data sets, such as earthquake risk by district, and used Python to normalize district names that were spelled differently across the data sets so they could be joined.",
+          "Instead of the nearest facility, the app shows the official evacuation site that Tokyo designates for each area.",
+          "Location history is processed entirely in the browser, so the app runs without a server. I used Claude Code for implementation and spent my own time deciding which data could be trusted and which features to cut."
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://cocoris.pages.dev"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/cocoris"
+          }
+        ]
+      },
+      {
+        "id": "crack-shot",
+        "title": "CRACK-SHOT",
+        "glyph": "CS",
+        "one": "A 3D mini golf puzzle: send a ball through the line between the other two and into the hole (4 stages)",
+        "event": "",
+        "period": "Mar - Jun 2026",
+        "form": "Solo",
+        "role": "Planning, working in the Unity editor (scenes and stage layout) and debugging. The code was written by generative AI (Claude Code).",
+        "tech": [
+          "Unity",
+          "C#",
+          "Claude Code"
+        ],
+        "highlight": [
+          "Fast balls slipped through collision checks, so I switched to checking whether the segment between the previous and current positions crosses the GATE segment.",
+          "I wrote my own coding conventions, such as naming rules, in a Markdown file for the AI to read, and refined them until the mistakes stopped.",
+          "Neon colors looked different depending on how they were rendered, so I tuned them to match and keep one consistent look."
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://unityroom.com/games/crack-shot"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/crack-shot"
+          }
+        ]
+      },
+      {
+        "id": "monorink",
+        "title": "Mono Rink",
+        "glyph": "MR",
+        "one": "Air hockey for two players on one keyboard, built around the mind games of the curve shot",
+        "event": "",
+        "period": "Oct - Dec 2025",
+        "form": "Solo",
+        "role": "Everything from planning to code, on my own (code written by hand)",
+        "tech": [
+          "Unity",
+          "C#"
+        ],
+        "highlight": [
+          "Each player gets only three curve shots, so deciding when to use them becomes part of the game.",
+          "The puck has both a minimum and a maximum speed, so rallies never stall and never get too fast to follow.",
+          "First to 9 points wins, which keeps matches short and quick."
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://unityroom.com/games/monorink"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/monorink"
+          }
+        ]
+      },
+      {
+        "id": "space-jump",
+        "title": "SPACE-JUMP",
+        "glyph": "SJ",
+        "one": "A side-scrolling action game where a snowman jumps over spikes. You can play it on the right-hand screen in this car",
+        "event": "Assignment for the course \"Visualization\"",
+        "period": "June 2024 (original) / June–July 2026 (Three.js version)",
+        "form": "Solo",
+        "role": "I wrote the original myself, from the idea to the code (C and OpenGL, about 750 lines). I used generative AI to port it to Three.js so it runs in the browser.",
+        "tech": [
+          "C",
+          "OpenGL",
+          "Three.js",
+          "JavaScript"
+        ],
+        "highlight": [
+          "The character, spikes, rocket and stars use no external assets: they are built from spheres, cylinders, cones and boxes.",
+          "The distance you travel is your score, and beating your best record triggers an effect. You can play with Space, the Up arrow key, a click or a tap.",
+          "The Three.js version adds an effect where the character breaks apart into its pieces on a hit, and a transition from the title screen to play."
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://mimish0778.github.io/space-jump/"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/space-jump"
+          },
+          {
+            "type": "githubOrig",
+            "url": "https://github.com/mimish0778/space-jump-opengl"
+          }
+        ]
+      },
+      {
+        "id": "octopus",
+        "title": "Octopus Sensei's Eight-Leg Meeting",
+        "glyph": "8",
+        "one": "An AI app where an eight-legged octopus offers ideas on your worry from eight different angles",
+        "event": "AI hackathon (3 hours of building)",
+        "period": "Jun 2026",
+        "form": "Team of 2",
+        "role": "Implementation (coded with generative AI)",
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Gemini API",
+          "Cloudflare Workers"
+        ],
+        "highlight": [
+          "A system prompt sets the eight angles, and the JSON response drives an animation where each leg reaches out with its comment.",
+          "I noticed during the event that the API key was exposed in the browser, but could not fix it within the three hours, so after the hackathon I rebuilt the app to call the API through Cloudflare Workers."
+        ],
+        "links": [
+          {
+            "type": "demo",
+            "url": "https://mimish0778.github.io/octopus-meeting/"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/mimish0778/octopus-meeting"
+          }
+        ]
+      }
+    ]
+  },
+  "activities": {
+    "lead": "A timeline with study and research as the main line and other activities alongside.",
+    "axisLabel": "Main line (study and research)",
+    "sideLabel": "Activities",
+    "items": [
+      {
+        "date": "2022.04",
+        "main": "Entered Tokyo City University, Faculty of Informatics, Department of Information Systems",
+        "side": []
+      },
+      {
+        "date": "2023.09",
+        "main": "",
+        "side": [
+          {
+            "text": "Started mentoring at a programming school for children (ongoing)"
+          }
+        ]
+      },
+      {
+        "date": "2024.03",
+        "main": "",
+        "side": [
+          {
+            "text": "Joined a programming contest with a team of 3 (until Aug), in charge of visual effects"
+          }
+        ]
+      },
+      {
+        "date": "2024.06",
+        "main": "",
+        "side": [
+          {
+            "text": "Built SPACE-JUMP in C and OpenGL for a class assignment",
+            "project": "space-jump"
+          }
+        ]
+      },
+      {
+        "date": "2024.08",
+        "main": "",
+        "side": [
+          {
+            "text": "Passed the Fundamental Information Technology Engineer Examination"
+          }
+        ]
+      },
+      {
+        "date": "2024.09",
+        "main": "Started bachelor's research (step counting on smartphones)",
+        "side": []
+      },
+      {
+        "date": "2025.10",
+        "main": "",
+        "side": [
+          {
+            "text": "Made Mono Rink (until Dec)",
+            "project": "monorink"
+          }
+        ]
+      },
+      {
+        "date": "2026.03",
+        "main": "Graduated (B.Informatics)",
+        "side": [
+          {
+            "text": "Won an ideathon hosted by an IT company (team of 4)"
+          },
+          {
+            "text": "Infrastructure engineering internship (6 days)"
+          },
+          {
+            "text": "Made CRACK-SHOT (until Jun)",
+            "project": "crack-shot"
+          }
+        ]
+      },
+      {
+        "date": "2026.04",
+        "main": "Entered the master's program at the Graduate School of Environmental and Information Studies, Tokyo City University, and started master's research",
+        "side": []
+      },
+      {
+        "date": "2026.06",
+        "main": "",
+        "side": [
+          {
+            "text": "Joined an AI hackathon (3 hours of building)",
+            "project": "octopus"
+          },
+          {
+            "text": "Ported SPACE-JUMP to Three.js with generative AI and published it",
+            "project": "space-jump"
+          }
+        ]
+      },
+      {
+        "date": "2026.08",
+        "main": "",
+        "side": [
+          {
+            "text": "Joined the Tokyo Governor's Cup Open Data Hackathon 2026",
+            "project": "cocoris"
+          }
+        ]
+      },
+      {
+        "date": "2026.09",
+        "main": "Research exhibit at the university festival (room tidiness scorer)",
+        "side": [
+          {
+            "text": "Joined a company's open program (IT engineer course)"
+          },
+          {
+            "text": "Joined the AI HACK hackathon",
+            "project": "after-flow"
+          }
+        ]
+      },
+      {
+        "date": "2027.03",
+        "main": "",
+        "upcoming": true,
+        "side": [
+          {
+            "text": "Planned research exhibit at Yume Festival (improving the university festival exhibit)"
+          }
+        ]
+      },
+      {
+        "date": "2028.03",
+        "main": "Expected to complete the master's program",
+        "upcoming": true,
+        "side": []
+      }
+    ]
+  },
+  "profile": {
+    "name": "Shuta Yamamoto",
+    "kana": "山本 修大",
+    "affiliation": [
+      "Master's student, Graduate School of Environmental and Information Studies, Tokyo City University (expected Mar 2028)",
+      "B.Informatics, Department of Information Systems, Faculty of Informatics, Tokyo City University (Mar 2026)"
+    ],
+    "bio": [
+      "I research machine learning, mainly image recognition, and build web apps, games and AI apps.",
+      "When I build, I care that users never get lost and that the details feel right. I use generative AI a lot, and I make sure I can explain which parts I decided and which parts I left to it.",
+      "Since my undergraduate years, I have mentored children at a programming school, teaching them how to make things."
+    ],
+    "skillGroups": [
+      {
+        "label": "Machine learning and research",
+        "items": [
+          "Python",
+          "PyTorch (ViT, transfer learning)",
+          "OpenCV",
+          "Flask"
+        ]
+      },
+      {
+        "label": "Web",
+        "items": [
+          "TypeScript",
+          "React",
+          "JavaScript",
+          "HTML / CSS",
+          "Three.js",
+          "MapLibre GL JS",
+          "Vite",
+          "PHP / MySQL"
+        ]
+      },
+      {
+        "label": "Games and graphics",
+        "items": [
+          "C / OpenGL",
+          "Unity (C#)",
+          "C++"
+        ]
+      },
+      {
+        "label": "Infrastructure and tools",
+        "items": [
+          "Linux server setup (coursework)",
+          "AWS EC2 (internship)",
+          "Git / GitHub",
+          "Claude Code"
+        ]
+      }
+    ],
+    "certLabel": "Certification",
+    "certs": [
+      "Fundamental Information Technology Engineer Examination (Aug 2024)"
+    ],
+    "skillsLabel": "Skills",
+    "affLabel": "Affiliation"
+  },
+  "site": {
+    "lead": "This portfolio is the inside of a train running through space. Click the door and the train stops at the next station; the door opens onto the research, projects or activities page.",
+    "sections": [
+      {
+        "h": "Tech",
+        "p": [
+          "Three.js (3D), Vite (build), Web Audio API (sound), HTML / CSS / JavaScript. A static site with no framework, hosted on GitHub Pages."
+        ]
+      },
+      {
+        "h": "The 3D car and stations",
+        "p": [
+          "The car, seats, doors, straps and station platforms are built in code from basic shapes such as rounded boxes, with no external 3D models.",
+          "The stars and nebulae outside are drawn with a shader and stream past with the train's speed."
+        ]
+      },
+      {
+        "h": "Light",
+        "p": [
+          "The lighting is designed as light coming in from outside. Area lights sit on the window and door glass: a faint blue glow while the train runs through space, growing brighter and whiter as it nears a station. The light flickers as platform pillars pass the windows, and spills in through the doorway when the door opens."
+        ]
+      },
+      {
+        "h": "Two screens",
+        "p": [
+          "The left screen above the door is a route map where you can choose the next stop. Everything on it is drawn in code on a canvas.",
+          "On the right screen you can play my game SPACE-JUMP as it is. When the camera moves in, the game is warped with a CSS matrix3d so it fits the screen exactly as seen at an angle."
+        ]
+      },
+      {
+        "h": "UI and camera",
+        "p": [
+          "Buttons and panels share one glass-like design to match the car. The camera drifts slowly and glides toward the door or a screen when you choose it."
+        ]
+      },
+      {
+        "h": "Sound",
+        "p": [
+          "The BGM, \"Light Beneath the Surface\", was generated with Google Gemini and plays on a loop. The sound effects use no audio files: a soft, low metallophone-like voice is synthesized in code with the Web Audio API, tuned to the tempo and key of the BGM. The running noise follows the speed."
+        ]
+      },
+      {
+        "h": "Details",
+        "p": [
+          "Everything from clicking the door to braking, stopping, the arrival chime, opening and closing the door and leaving for the next station is handled as a single state machine, so the scene stays consistent whatever order you click in.",
+          "All Japanese and English text is kept in data files and switches without reloading the page. The site supports phones, keyboard use and reduced-motion settings."
+        ]
+      },
+      {
+        "h": "Use of generative AI",
+        "p": [
+          "I decided the concept, structure, content and visual direction myself, and used generative AI (Claude Code) for the implementation. The BGM was generated with Google Gemini."
+        ]
+      },
+      {
+        "h": "Fonts",
+        "p": [
+          "Saira, Saira Condensed and Zen Kaku Gothic New (all SIL Open Font License 1.1, loaded from Google Fonts)."
+        ]
+      }
+    ],
+    "repoLabel": "Repository of this site",
+    "repo": "https://github.com/mimish0778/mimish0778.github.io"
+  },
+  "contact": {
+    "lead": "Please get in touch by email.",
+    "mailLabel": "Email",
+    "links": [
+      {
+        "label": "GitHub",
+        "handle": "mimish0778",
+        "url": "https://github.com/mimish0778"
+      }
+    ]
+  }
+}
