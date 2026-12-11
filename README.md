@@ -96,3 +96,7 @@ npm run preview   # http://localhost:4173/ で dist/ を表示
 - BGM「Light Beneath the Surface」：Google Gemini で生成
 - フォント：[Saira](https://fonts.google.com/specimen/Saira)、[Saira Condensed](https://fonts.google.com/specimen/Saira+Condensed)、[Zen Kaku Gothic New](https://fonts.google.com/specimen/Zen+Kaku+Gothic+New)（SIL Open Font License 1.1、Google Fonts から読み込み）
 - [Three.js](https://github.com/mrdoob/three.js)（MIT License）
+
+## ライセンス
+
+ソースコードは [MIT License](LICENSE) です。BGM（`public/audio/`）、画像（`public/projects/`、`docs/images/`、`public/favicon.svg`）、`src/data/` の文章（自己紹介・研究・作品・活動の内容）は対象外で、無断での再利用はできません。
