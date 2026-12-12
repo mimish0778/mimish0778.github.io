@@ -127,7 +127,7 @@
         "label": "Exhibition",
         "period": "Sep 12-13, 2026",
         "title": "University festival lab exhibit: room tidiness scorer",
-        "summary": "I built, on my own, an exhibit that films a miniature room and scores its tidiness on the spot. At the university festival's lab exhibition, many visitors, from elementary school children to adults, tried it out.",
+        "summary": "I built, on my own, an exhibit that films a miniature room and scores its tidiness on the spot. At the university festival's lab exhibition, around 50 visitors, from elementary school children to adults, tried it out.",
         "methods": [
           "Scores the camera feed at fixed intervals",
           "Runs offline on a CPU only",
@@ -513,7 +513,7 @@
     "bio": [
       "I research machine learning, mainly image recognition, and build web apps, games and AI apps.",
       "When I build, I care that users never get lost and that the details feel right. I use generative AI a lot, and I make sure I can explain which parts I decided and which parts I left to it.",
-      "Since my undergraduate years, I have mentored children at a programming school, teaching them how to make things."
+      "Since my undergraduate years, I have mentored children at a programming school, teaching them how to make things. I now also lead the classroom, running the day's sessions and supporting newer staff."
     ],
     "skillGroups": [
       {
